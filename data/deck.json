@@ -1,0 +1,29 @@
+{
+ "title": "The Architects of Tomorrow",
+ "palettes": {
+  "Cups": [
+   "#1B7A78",
+   "Moss Green",
+   "Carved Timber Brown",
+   "Sacred Water Blue"
+  ],
+  "Wands": [
+   "#C49A46",
+   "Coastal Blue",
+   "Desert Sand",
+   "Forest Green"
+  ],
+  "Pentacles": [
+   "#101B3D",
+   "#256C58",
+   "#543D78",
+   "#C49A46"
+  ],
+  "Swords": [
+   "#101B3D",
+   "#2855A3",
+   "#BEC8D0",
+   "#76D9DE"
+  ]
+ }
+}

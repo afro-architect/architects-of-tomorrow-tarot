@@ -1,0 +1,110 @@
+[
+ {
+  "id": "daily",
+  "name": "Daily Draw",
+  "count": 1,
+  "blurb": "One card for the day ahead.",
+  "positions": [
+   {
+    "name": "Today",
+    "meaning": "the energy to carry through your day"
+   }
+  ]
+ },
+ {
+  "id": "mmc",
+  "name": "Maiden \u00b7 Mother \u00b7 Crone",
+  "count": 3,
+  "blurb": "Three life-stages of wisdom: what is emerging, what is sustaining, what is held in lineage.",
+  "positions": [
+   {
+    "name": "Maiden",
+    "meaning": "what is new, curious and emerging"
+   },
+   {
+    "name": "Mother",
+    "meaning": "what you are nurturing and sustaining now"
+   },
+   {
+    "name": "Crone",
+    "meaning": "the long view, lineage and wisdom to pass on"
+   }
+  ]
+ },
+ {
+  "id": "crossroads",
+  "name": "Community Circle",
+  "count": 5,
+  "blurb": "A five-card look at a decision and the people around it.",
+  "positions": [
+   {
+    "name": "The Question",
+    "meaning": "the heart of the matter"
+   },
+   {
+    "name": "Your Strength",
+    "meaning": "what you bring"
+   },
+   {
+    "name": "Your Challenge",
+    "meaning": "what needs tending"
+   },
+   {
+    "name": "Your Community",
+    "meaning": "who or what supports you"
+   },
+   {
+    "name": "The Harvest",
+    "meaning": "what may grow from this"
+   }
+  ]
+ },
+ {
+  "id": "celtic",
+  "name": "Celtic Cross",
+  "count": 10,
+  "blurb": "The classic ten-card deep dive.",
+  "positions": [
+   {
+    "name": "Present",
+    "meaning": "where you stand"
+   },
+   {
+    "name": "Crossing",
+    "meaning": "what crosses your path"
+   },
+   {
+    "name": "Foundation",
+    "meaning": "the root of the situation"
+   },
+   {
+    "name": "Recent Past",
+    "meaning": "what is passing away"
+   },
+   {
+    "name": "Crown",
+    "meaning": "your highest aim"
+   },
+   {
+    "name": "Near Future",
+    "meaning": "what approaches"
+   },
+   {
+    "name": "Self",
+    "meaning": "how you see yourself"
+   },
+   {
+    "name": "Environment",
+    "meaning": "the people and place around you"
+   },
+   {
+    "name": "Hopes & Fears",
+    "meaning": "what you wish and dread"
+   },
+   {
+    "name": "Outcome",
+    "meaning": "where this may lead"
+   }
+  ]
+ }
+]

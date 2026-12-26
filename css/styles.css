@@ -59,3 +59,7 @@ main{padding:20px;outline:none}.controls{display:flex;gap:10px;justify-content:c
 #shareMsg{white-space:pre-line;max-width:min(520px,90vw);max-height:40vh;overflow:auto;text-align:center}
 
 @media(max-width:760px){.lab{bottom:auto;top:calc(100% + 6px);line-height:1.2;font-size:.75rem}}
+
+.final .x{top:12px;right:12px;width:44px;height:44px;border-radius:50%;padding:0}
+.final .x,.final .x:hover:not(:disabled),.final .x:focus-visible{border:0;background:none;outline:none;color:var(--cream);opacity:.6;font-size:1.5rem}
+.final .x:focus-visible{opacity:1;text-shadow:0 0 8px var(--cy)}

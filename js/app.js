@@ -14,8 +14,8 @@ async function init(){
  $("#rev").onchange=()=>{if(S.phase!=="idle"){say("Reversal setting changed. Reshuffle to apply it.")}};
  $("#btnShuffle").onclick=shuffle;$("#btnCut").onclick=cut;$("#btnSpread").onclick=fan;$("#btnRead").onclick=()=>{S.idx=0;openCard()};
  $("#mClose").onclick=closeCard;$("#mNext").onclick=closeCard;wireWave();
- document.addEventListener("keydown",e=>{if(e.key==="Escape"&&S.open)closeCard()});
- $("#again").onclick=()=>{$("#final").hidden=true;reset()};$("#share").onclick=share;
+ document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(S.open)closeCard();else $("#final").hidden=true});
+ $("#fClose").onclick=()=>{$("#final").hidden=true;$("#btnRead").focus({preventScroll:true})};$("#again").onclick=()=>{$("#final").hidden=true;reset()};$("#share").onclick=share;
  window.onhashchange=route;route();
 }
 function route(){const h=location.hash||"#/read",[path,q]=h.split("?");const arc=path==="#/arcana";

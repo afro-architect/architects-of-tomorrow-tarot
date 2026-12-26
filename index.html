@@ -30,5 +30,5 @@
 <div class="player"><button id="ttsPlay" aria-label="Play narration"></button><canvas id="wave" tabindex="0" role="slider" aria-label="Narration position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas><span id="time">0:00</span></div></div>
 <details open><summary>Transcript</summary><p id="mTranscript"></p></details>
 <div class="nav"><button id="mNext" class="primary"></button></div></div></div></div>
-<div id="final" class="final" hidden><h2>Your reading is complete</h2><div class="row"><button id="again" class="primary">Reshuffle</button><button id="share">Share</button></div><p id="shareMsg" role="status"></p></div>
+<div id="final" class="final" role="dialog" aria-label="Reading complete" hidden><button id="fClose" class="x" aria-label="Close">&times;</button><h2>Your reading is complete</h2><div class="row"><button id="again" class="primary">Reshuffle</button><button id="share">Share</button></div><p id="shareMsg" role="status"></p></div>
 <script src="js/app.js"></script></body></html>

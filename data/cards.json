@@ -97,9 +97,10 @@
   "keywords_reversed": "Misalignment, avoided choice",
   "value": "alignment",
   "role": "Archetype",
-  "alt": "The Lovers, major arcana 6. A dignified older Black figure in contemporary, chic clothing embodies alignment, partnership, choice, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-lovers.png",
-  "illustrated": false
+  "alt": "The Lovers, major arcana 6. In a community kitchen, a girl finishes a bowl of stew for someone she cares about while a chef guides her hand.",
+  "image": "images/cards/the-lovers.jpg",
+  "illustrated": true,
+  "video": "video/the-lovers.mp4"
  },
  {
   "id": "the-chariot",
@@ -231,9 +232,10 @@
   "keywords_reversed": "Release, reclaiming power",
   "value": "attachment",
   "role": "Archetype",
-  "alt": "The Devil, major arcana 15. A dignified older Black figure in contemporary, chic clothing embodies attachment, shadow work, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-devil.png",
-  "illustrated": false
+  "alt": "The Devil, major arcana 15. A blues guitarist plays outside a brownstone, and three women are swept up in the music at the windows and on the steps.",
+  "image": "images/cards/the-devil.jpg",
+  "illustrated": true,
+  "video": "video/the-devil.mp4"
  },
  {
   "id": "the-tower",
@@ -275,9 +277,10 @@
   "keywords_reversed": "Clarity returning, confusion lifting",
   "value": "dreams",
   "role": "Archetype",
-  "alt": "The Moon, major arcana 18. A dignified older Black figure in contemporary, chic clothing embodies dreams, uncertainty, intuition, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-moon.png",
-  "illustrated": false
+  "alt": "The Moon, major arcana 18. On a moonlit boardwalk, a painter looks up through the mist while an elder in a rocking chair watches him with pride.",
+  "image": "images/cards/the-moon.jpg",
+  "illustrated": true,
+  "video": "video/the-moon.mp4"
  },
  {
   "id": "the-sun",

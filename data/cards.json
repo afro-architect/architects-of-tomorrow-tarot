@@ -319,9 +319,9 @@
   "value": "Spark of Inspiration",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Ace of Wands (Spark of Inspiration). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Ace of Wands (Spark of Inspiration). An elder with long silver locs passes a sprouting wooden staff to a young woman on a sunlit coastal cliff.",
   "image": "images/cards/ace-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Spark of Inspiration"
  },
  {
@@ -336,9 +336,9 @@
   "value": "Planning the Journey",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Two of Wands (Planning the Journey). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Two of Wands (Planning the Journey). A woman studies a map between two staffs on a coastal terrace while elders look out to sea.",
   "image": "images/cards/two-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Planning the Journey"
  },
  {
@@ -353,9 +353,9 @@
   "value": "Collective Vision",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Three of Wands (Collective Vision). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Three of Wands (Collective Vision). A master builder and two apprentices raise tall carved timbers on a wooden boat at the shore.",
   "image": "images/cards/three-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Collective Vision"
  },
  {
@@ -370,9 +370,9 @@
   "value": "Celebration of Harvest",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Four of Wands (Celebration of Harvest). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Four of Wands (Celebration of Harvest). A joyful crowd dances beneath a flower-garlanded arch of wooden staffs at dusk.",
   "image": "images/cards/four-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Celebration of Harvest"
  },
  {
@@ -387,9 +387,9 @@
   "value": "Creative Conflict",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Five of Wands (Creative Conflict). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Five of Wands (Creative Conflict). Five adults spar playfully with wooden staffs on a rocky coast.",
   "image": "images/cards/five-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Creative Conflict"
  },
  {
@@ -404,9 +404,9 @@
   "value": "Triumphant Return",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Six of Wands (Triumphant Return). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Six of Wands (Triumphant Return). A silver-loced coastal leader walks home with young volunteers carrying staffs along a newly planted shoreline.",
   "image": "images/cards/six-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Triumphant Return"
  },
  {
@@ -421,9 +421,9 @@
   "value": "Defending the Shore",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Seven of Wands (Defending the Shore). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Seven of Wands (Defending the Shore). An elder leader and young adults stand firm together with staffs before a palm grove.",
   "image": "images/cards/seven-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Defending the Shore"
  },
  {
@@ -438,9 +438,9 @@
   "value": "Rapid Growth",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Eight of Wands (Rapid Growth). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Eight of Wands (Rapid Growth). Two sailors handle a fast boat with long poles lashed across the deck under an evening sky.",
   "image": "images/cards/eight-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Rapid Growth"
  },
  {
@@ -455,9 +455,9 @@
   "value": "Resilience",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Nine of Wands (Resilience). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Nine of Wands (Resilience). An elder with a bandaged wrist shows a young woman how to lash a sturdy fence of staffs.",
   "image": "images/cards/nine-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Resilience"
  },
  {
@@ -472,9 +472,9 @@
   "value": "Burden of Leadership",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Ten of Wands (Burden of Leadership). Placeholder art from the Wands style guide; final illustration to come.",
+  "alt": "Ten of Wands (Burden of Leadership). Farmers in hats and headwraps carry a shared bundle of wooden staffs through a palm grove.",
   "image": "images/cards/ten-of-wands.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Burden of Leadership"
  },
  {
@@ -553,9 +553,9 @@
   "value": "New Emotional Beginning",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Ace of Cups (New Emotional Beginning). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Ace of Cups (New Emotional Beginning). An elder with silver locs places a golden cup into the hands of a young woman beside a turquoise spring.",
   "image": "images/cards/ace-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "New Emotional Beginning"
  },
  {
@@ -570,9 +570,9 @@
   "value": "Partnership",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Two of Cups (Partnership). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Two of Cups (Partnership). An elder and a young woman sit face to face with cups of tea, listening closely beside a temple pool.",
   "image": "images/cards/two-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Partnership"
  },
  {
@@ -587,9 +587,9 @@
   "value": "Community Healing",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Three of Cups (Community Healing). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Three of Cups (Community Healing). Three women laugh and raise golden cups together in a flowering garden with a stone arch and waterfall.",
   "image": "images/cards/three-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Community Healing"
  },
  {
@@ -604,9 +604,9 @@
   "value": "Rest & Restoration",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Four of Cups (Rest & Restoration). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Four of Cups (Rest & Restoration). A mentor offers a cup to a withdrawn young man under a great tree, with three more cups set before them.",
   "image": "images/cards/four-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Rest & Restoration"
  },
  {
@@ -621,9 +621,9 @@
   "value": "Grief & Support",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Five of Cups (Grief & Support). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Five of Cups (Grief & Support). An elder comforts a grieving woman beside spilled cups and points to those still standing.",
   "image": "images/cards/five-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Grief & Support"
  },
  {
@@ -638,9 +638,9 @@
   "value": "Nostalgia & Mentorship",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Six of Cups (Nostalgia & Mentorship). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Six of Cups (Nostalgia & Mentorship). An elder teaches three children to prepare botanical infusions in a mossy temple courtyard.",
   "image": "images/cards/six-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Nostalgia & Mentorship"
  },
  {
@@ -655,9 +655,9 @@
   "value": "Intuitive Choices",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Seven of Cups (Intuitive Choices). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Seven of Cups (Intuitive Choices). A wise woman guides a young adult in choosing among ornate cups of herbs and water.",
   "image": "images/cards/seven-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Intuitive Choices"
  },
  {
@@ -672,9 +672,9 @@
   "value": "Emotional Mastery",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Eight of Cups (Emotional Mastery). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Eight of Cups (Emotional Mastery). An elder gives a lantern and blessing to a young traveler by a waterfall, cups left neatly behind.",
   "image": "images/cards/eight-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Emotional Mastery"
  },
  {
@@ -689,9 +689,9 @@
   "value": "Contentment",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Nine of Cups (Contentment). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Nine of Cups (Contentment). A joyful elder host pours for two younger women beneath shelves of golden cups.",
   "image": "images/cards/nine-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Contentment"
  },
  {
@@ -706,9 +706,9 @@
   "value": "Family Legacy",
   "role": "Scene",
   "domain": "emotion, relationships and spirit",
-  "alt": "Ten of Cups (Family Legacy). Placeholder art from the Cups style guide; final illustration to come.",
+  "alt": "Ten of Cups (Family Legacy). A multigenerational group shares a meal at a long outdoor table beneath a rainbow.",
   "image": "images/cards/ten-of-cups.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Family Legacy"
  },
  {
@@ -787,7 +787,7 @@
   "value": "Breakthrough & Clarity",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Ace of Swords (Breakthrough & Clarity). A silver-locked elder with closed eyes and a serene smile lifts her open palm beneath a glowing light-blade on a gilded armillary stand against a starry dome.",
+  "alt": "Ace of Swords (Breakthrough & Clarity). A silver-haired elder and a young apprentice raise a glowing blue sword together in a sunlit futuristic hall.",
   "image": "images/cards/ace-of-swords.jpg",
   "illustrated": true,
   "concept": "Breakthrough & Clarity"
@@ -804,7 +804,7 @@
   "value": "Discernment & Choice",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Two of Swords (Discernment & Choice). A young woman with a gold-wrapped braided updo rests a pen to her chin, gazing upward in thought over rolled plans, in a garden of arches and water.",
+  "alt": "Two of Swords (Discernment & Choice). A mentor with silver locs guides two children over a glowing design table where two silver swords lie crossed.",
   "image": "images/cards/two-of-swords.jpg",
   "illustrated": true,
   "concept": "Discernment & Choice"
@@ -821,7 +821,7 @@
   "value": "Healing & Repair",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Three of Swords (Healing & Repair). A silver-haired elder with glasses, a young woman and a smiling young man lean over a drafting table, tracing a celestial plan together.",
+  "alt": "Three of Swords (Healing & Repair). A silver-haired engineer and three young apprentices repair a curving solar installation with slender silver tools.",
   "image": "images/cards/three-of-swords.jpg",
   "illustrated": true,
   "concept": "Healing & Repair"
@@ -838,7 +838,7 @@
   "value": "Rest & Restoration",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Four of Swords (Rest & Restoration). A silver-haired woman reclines with eyes closed among ferns under a stone wall of mounted blades, wrapped in a soft throw.",
+  "alt": "Four of Swords (Rest & Restoration). An elder healer watches over a resting young person in a deep blue room with swords mounted on the wall.",
   "image": "images/cards/four-of-swords.jpg",
   "illustrated": true,
   "concept": "Rest & Restoration"
@@ -855,7 +855,7 @@
   "value": "Accountability & Reconciliation",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Five of Swords (Accountability & Reconciliation). A silver-haired matriarch gestures openly as she mediates a calm conversation with two youths over a sketched plan.",
+  "alt": "Five of Swords (Accountability & Reconciliation). A matriarch leads a seated repair circle around glowing swords laid down on a starry floor.",
   "image": "images/cards/five-of-swords.jpg",
   "illustrated": true,
   "concept": "Accountability & Reconciliation"
@@ -872,7 +872,7 @@
   "value": "Transition & Guidance",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Six of Swords (Transition & Guidance). A smiling woman in a cream wrap steers a ferry carrying children across restored waterways toward a city and a stone bridge.",
+  "alt": "Six of Swords (Transition & Guidance). A silver-curled elder in a boat on calm blue water shows three children a glowing star chart, swords standing upright along both sides.",
   "image": "images/cards/six-of-swords.jpg",
   "illustrated": true,
   "concept": "Transition & Guidance"
@@ -889,7 +889,7 @@
   "value": "Strategy & Resourcefulness",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Seven of Swords (Strategy & Resourcefulness). A young woman with an afro, a pack and a rolled scroll glances back over her shoulder in a lush garden beneath old stone arches.",
+  "alt": "Seven of Swords (Strategy & Resourcefulness). A silver-loced mentor and a young inventor review a case of slim sword-shaped instruments in a busy workshop.",
   "image": "images/cards/seven-of-swords.jpg",
   "illustrated": true,
   "concept": "Strategy & Resourcefulness"
@@ -906,7 +906,7 @@
   "value": "Overcoming Limitations",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Eight of Swords (Overcoming Limitations). A focused woman in glasses with a twisted updo adjusts a brass astronomical instrument at a workbench.",
+  "alt": "Eight of Swords (Overcoming Limitations). A mentor steadies a smiling young woman among tall crystal swords while neighbors gather in support.",
   "image": "images/cards/eight-of-swords.jpg",
   "illustrated": true,
   "concept": "Overcoming Limitations"
@@ -923,7 +923,7 @@
   "value": "Anxiety & Reassurance",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Nine of Swords (Anxiety & Reassurance). A young woman with finger coils rests her head on her hand, worried, while a silver-haired elder gently comforts her.",
+  "alt": "Nine of Swords (Anxiety & Reassurance). At night an elder sits close with a worried young adult, talking things through beneath a wall of swords.",
   "image": "images/cards/nine-of-swords.jpg",
   "illustrated": true,
   "concept": "Anxiety & Reassurance"
@@ -940,7 +940,7 @@
   "value": "Endings & Renewal",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Ten of Swords (Endings & Renewal). A bearded elder and two children plant seedlings together in a flourishing garden behind slender blade-shaped railings.",
+  "alt": "Ten of Swords (Endings & Renewal). At sunrise neighbors of several generations rebuild a wind turbine, with swords set down in the earth below.",
   "image": "images/cards/ten-of-swords.jpg",
   "illustrated": true,
   "concept": "Endings & Renewal"
@@ -957,7 +957,7 @@
   "value": "The Emerging Innovator",
   "role": "Maiden",
   "domain": "mind, truth and communication",
-  "alt": "Page of Swords. A radiant young Black woman with braided updo and gold hair cuff holds a gilded armillary sphere, explaining it to curious children in an observatory garden. Curious, observant and eager to share new knowledge.",
+  "alt": "Page of Swords. A young apprentice holds a glowing blueprint and a slim sword while a smiling elder looks on.",
   "image": "images/cards/page-of-swords.jpg",
   "illustrated": true,
   "role_title": "The Emerging Innovator"
@@ -974,7 +974,7 @@
   "value": "The Guardian of Progress",
   "role": "Protector",
   "domain": "mind, truth and communication",
-  "alt": "Knight of Swords. A composed woman with long locs and gold earrings stands before wind turbines and community builders, gaze steady and decisive. Disciplined and bold in bringing solutions to the community.",
+  "alt": "Knight of Swords. A young innovator with a sword at her side delivers a solar kit to gathered neighbors.",
   "image": "images/cards/knight-of-swords.jpg",
   "illustrated": true,
   "role_title": "The Guardian of Progress"
@@ -991,7 +991,7 @@
   "value": "The Visionary Matriarch",
   "role": "Mother / Crone",
   "domain": "mind, truth and communication",
-  "alt": "Queen of Swords. A silver-locked matriarch in an indigo patterned wrap rests her chin on her hand beneath a starry armillary dome, clear-sighted, strategic and compassionate.",
+  "alt": "Queen of Swords. A silver-haired matriarch holds an upright sword and looks toward you beside a student at a glowing console.",
   "image": "images/cards/queen-of-swords.jpg",
   "illustrated": true,
   "role_title": "The Visionary Matriarch"
@@ -1008,7 +1008,7 @@
   "value": "The Distinguished Steward",
   "role": "Elder steward",
   "domain": "mind, truth and communication",
-  "alt": "King of Swords. A bearded elder in glasses and an indigo-and-gold patterned coat gestures warmly to a young listener over an open book, wise, collaborative and nurturing future makers.",
+  "alt": "King of Swords. A distinguished elder with silver locs holds an upright sword while explaining an idea to young adults.",
   "image": "images/cards/king-of-swords.jpg",
   "illustrated": true,
   "role_title": "The Distinguished Steward"
@@ -1025,9 +1025,9 @@
   "value": "Seed of Prosperity",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Ace of Pentacles (Seed of Prosperity). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Ace of Pentacles (Seed of Prosperity). Hands of several generations offer a gold pentacle over a garden bed with a new seedling.",
   "image": "images/cards/ace-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Seed of Prosperity"
  },
  {
@@ -1042,9 +1042,9 @@
   "value": "Balancing Resources",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Two of Pentacles (Balancing Resources). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Two of Pentacles (Balancing Resources). A mentor teaches a young man to balance two gold pentacles on a brass scale.",
   "image": "images/cards/two-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Balancing Resources"
  },
  {
@@ -1059,9 +1059,9 @@
   "value": "Collaborative Craft",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Three of Pentacles (Collaborative Craft). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Three of Pentacles (Collaborative Craft). An elder, a craftsman and a young woman study a drawing at a workbench set with three gold pentacles.",
   "image": "images/cards/three-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Collaborative Craft"
  },
  {
@@ -1076,9 +1076,9 @@
   "value": "Securing the Foundation",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Four of Pentacles (Securing the Foundation). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Four of Pentacles (Securing the Foundation). A financial elder reads a ledger with two young adults behind a carved chest marked with pentacles.",
   "image": "images/cards/four-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Securing the Foundation"
  },
  {
@@ -1093,9 +1093,9 @@
   "value": "Scarcity & Innovation",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Five of Pentacles (Scarcity & Innovation). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Five of Pentacles (Scarcity & Innovation). On a rainy street a neighbor wraps a blanket around a woman beside a lit window marked with pentacles.",
   "image": "images/cards/five-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Scarcity & Innovation"
  },
  {
@@ -1110,9 +1110,9 @@
   "value": "Generosity",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Six of Pentacles (Generosity). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Six of Pentacles (Generosity). A market elder in a headwrap hands a gold pentacle coin to a young man across a produce stall.",
   "image": "images/cards/six-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Generosity"
  },
  {
@@ -1127,9 +1127,9 @@
   "value": "Patient Cultivation",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Seven of Pentacles (Patient Cultivation). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Seven of Pentacles (Patient Cultivation). An elder and an apprentice share a glowing fruit beside a tree hung with gold pentacles.",
   "image": "images/cards/seven-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Patient Cultivation"
  },
  {
@@ -1144,9 +1144,9 @@
   "value": "Mastery in Progress",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Eight of Pentacles (Mastery in Progress). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Eight of Pentacles (Mastery in Progress). A master maker guides an apprentice in building a gold astronomical instrument.",
   "image": "images/cards/eight-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Mastery in Progress"
  },
  {
@@ -1161,9 +1161,9 @@
   "value": "Abundant Harvest",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Nine of Pentacles (Abundant Harvest). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Nine of Pentacles (Abundant Harvest). A woman in an emerald drape walks a younger woman through the orchard and observatory garden she built.",
   "image": "images/cards/nine-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Abundant Harvest"
  },
  {
@@ -1178,9 +1178,9 @@
   "value": "Legacy Wealth",
   "role": "Scene",
   "domain": "work, resources and legacy",
-  "alt": "Ten of Pentacles (Legacy Wealth). Placeholder art from the Pentacles style guide; final illustration to come.",
+  "alt": "Ten of Pentacles (Legacy Wealth). An elder shares a family chest and heirlooms with younger generations on a porch with pentacle ironwork.",
   "image": "images/cards/ten-of-pentacles.jpg",
-  "illustrated": false,
+  "illustrated": true,
   "concept": "Legacy Wealth"
  },
  {

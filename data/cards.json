@@ -9,9 +9,10 @@
   "keywords_reversed": "Recklessness, hesitation",
   "value": "fresh starts",
   "role": "Archetype",
-  "alt": "The Fool, major arcana 0. A dignified older Black figure in contemporary, chic clothing embodies fresh starts, trust, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-fool.png",
-  "illustrated": false
+  "alt": "The Fool, major arcana 0. Friends at a roller rink reach out to help a skater who is learning, laughing as they go.",
+  "image": "images/cards/the-fool.jpg",
+  "illustrated": true,
+  "video": "video/the-fool.mp4"
  },
  {
   "id": "the-magician",
@@ -23,9 +24,10 @@
   "keywords_reversed": "Scattered effort, misused talent",
   "value": "skill",
   "role": "Archetype",
-  "alt": "The Magician, major arcana 1. A dignified older Black figure in contemporary, chic clothing embodies skill, resourcefulness, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-magician.png",
-  "illustrated": false
+  "alt": "The Magician, major arcana 1. Neighbors in a bicycle repair garage work on one wheel together, tools in hand.",
+  "image": "images/cards/the-magician.jpg",
+  "illustrated": true,
+  "video": "video/the-magician.mp4"
  },
  {
   "id": "the-high-priestess",
@@ -37,9 +39,10 @@
   "keywords_reversed": "Ignored instincts, secrecy",
   "value": "intuition",
   "role": "Archetype",
-  "alt": "The High Priestess, major arcana 2. A dignified older Black figure in contemporary, chic clothing embodies intuition, inner knowing, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-high-priestess.png",
-  "illustrated": false
+  "alt": "The High Priestess, major arcana 2. A woman sits at her kitchen table at night, hand on her chest and eyes closed, listening inward before a hard choice.",
+  "image": "images/cards/the-high-priestess.jpg",
+  "illustrated": true,
+  "video": "video/the-high-priestess.mp4"
  },
  {
   "id": "the-empress",
@@ -79,9 +82,10 @@
   "keywords_reversed": "Dogma, breaking with convention",
   "value": "tradition",
   "role": "Archetype",
-  "alt": "The Hierophant, major arcana 5. A dignified older Black figure in contemporary, chic clothing embodies tradition, mentorship, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-hierophant.png",
-  "illustrated": false
+  "alt": "The Hierophant, major arcana 5. A judge leans from the bench to listen to a young woman, and her supporters stand beside her.",
+  "image": "images/cards/the-hierophant.jpg",
+  "illustrated": true,
+  "video": "video/the-hierophant.mp4"
  },
  {
   "id": "the-lovers",
@@ -107,9 +111,10 @@
   "keywords_reversed": "Lost direction, forcing it",
   "value": "determination",
   "role": "Archetype",
-  "alt": "The Chariot, major arcana 7. A dignified older Black figure in contemporary, chic clothing embodies determination, direction, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-chariot.png",
-  "illustrated": false
+  "alt": "The Chariot, major arcana 7. A wheelchair racer drives down the track while her community runs and cheers behind her.",
+  "image": "images/cards/the-chariot.jpg",
+  "illustrated": true,
+  "video": "video/the-chariot.mp4"
  },
  {
   "id": "strength",
@@ -121,9 +126,10 @@
   "keywords_reversed": "Self-doubt, depletion",
   "value": "courage",
   "role": "Archetype",
-  "alt": "Strength, major arcana 8. A dignified older Black figure in contemporary, chic clothing embodies courage, gentle power, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/strength.png",
-  "illustrated": false
+  "alt": "Strength, major arcana 8. Under the moon, an older woman rests a hand on a young speaker's shoulder as they find the courage to step up to the microphone.",
+  "image": "images/cards/strength.jpg",
+  "illustrated": true,
+  "video": "video/strength.mp4"
  },
  {
   "id": "the-hermit",
@@ -135,9 +141,10 @@
   "keywords_reversed": "Isolation, withdrawal",
   "value": "reflection",
   "role": "Archetype",
-  "alt": "The Hermit, major arcana 9. A dignified older Black figure in contemporary, chic clothing embodies reflection, guidance, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-hermit.png",
-  "illustrated": false
+  "alt": "The Hermit, major arcana 9. An elder raises a lantern on a forest path so a young hiker can find the way.",
+  "image": "images/cards/the-hermit.jpg",
+  "illustrated": true,
+  "video": "video/the-hermit.mp4"
  },
  {
   "id": "wheel-of-fortune",
@@ -149,9 +156,10 @@
   "keywords_reversed": "Resistance to change, setbacks",
   "value": "cycles",
   "role": "Archetype",
-  "alt": "Wheel of Fortune, major arcana 10. A dignified older Black figure in contemporary, chic clothing embodies cycles, turning points, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/wheel-of-fortune.png",
-  "illustrated": false
+  "alt": "Wheel of Fortune, major arcana 10. An elder and a teenage girl laugh as they reshape a pot on a spinning wheel.",
+  "image": "images/cards/wheel-of-fortune.jpg",
+  "illustrated": true,
+  "video": "video/wheel-of-fortune.mp4"
  },
  {
   "id": "justice",
@@ -163,9 +171,10 @@
   "keywords_reversed": "Bias, avoided accountability",
   "value": "fairness",
   "role": "Archetype",
-  "alt": "Justice, major arcana 11. A dignified older Black figure in contemporary, chic clothing embodies fairness, accountability, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/justice.png",
-  "illustrated": false
+  "alt": "Justice, major arcana 11. People sit in a restorative circle in a warm, sunlit room, listening as one person holds the talking piece.",
+  "image": "images/cards/justice.jpg",
+  "illustrated": true,
+  "video": "video/justice.mp4"
  },
  {
   "id": "the-hanged-one",
@@ -177,9 +186,10 @@
   "keywords_reversed": "Stalling, needless sacrifice",
   "value": "pause",
   "role": "Archetype",
-  "alt": "The Hanged One, major arcana 12. A dignified older Black figure in contemporary, chic clothing embodies pause, new perspective, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-hanged-one.png",
-  "illustrated": false
+  "alt": "The Hanged One, major arcana 12. A person hangs upside down in soft fabric while a teacher steadies them.",
+  "image": "images/cards/the-hanged-one.jpg",
+  "illustrated": true,
+  "video": "video/the-hanged-one.mp4"
  },
  {
   "id": "death",
@@ -191,9 +201,10 @@
   "keywords_reversed": "Clinging, fear of change",
   "value": "endings",
   "role": "Archetype",
-  "alt": "Death, major arcana 13. A dignified older Black figure in contemporary, chic clothing embodies endings, transformation, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/death.png",
-  "illustrated": false
+  "alt": "Death, major arcana 13. People share seeds beside a young plant and packed boxes, marking an ending and a new start.",
+  "image": "images/cards/death.jpg",
+  "illustrated": true,
+  "video": "video/death.mp4"
  },
  {
   "id": "temperance",
@@ -205,9 +216,10 @@
   "keywords_reversed": "Excess, imbalance",
   "value": "balance",
   "role": "Archetype",
-  "alt": "Temperance, major arcana 14. A dignified older Black figure in contemporary, chic clothing embodies balance, patience, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/temperance.png",
-  "illustrated": false
+  "alt": "Temperance, major arcana 14. An elder in a sunroom pours tea while a young man learns the measure.",
+  "image": "images/cards/temperance.jpg",
+  "illustrated": true,
+  "video": "video/temperance.mp4"
  },
  {
   "id": "the-devil",
@@ -233,9 +245,10 @@
   "keywords_reversed": "Averted disaster, fear of change",
   "value": "upheaval",
   "role": "Archetype",
-  "alt": "The Tower, major arcana 16. A dignified older Black figure in contemporary, chic clothing embodies upheaval, revelation, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-tower.png",
-  "illustrated": false
+  "alt": "The Tower, major arcana 16. Builders in harnesses raise a tall timber structure on scaffolding as a storm breaks overhead.",
+  "image": "images/cards/the-tower.jpg",
+  "illustrated": true,
+  "video": "video/the-tower.mp4"
  },
  {
   "id": "the-star",
@@ -247,9 +260,10 @@
   "keywords_reversed": "Discouragement, lost faith",
   "value": "hope",
   "role": "Archetype",
-  "alt": "The Star, major arcana 17. A dignified older Black figure in contemporary, chic clothing embodies hope, healing, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-star.png",
-  "illustrated": false
+  "alt": "The Star, major arcana 17. On a rooftop at dusk, a woman tucks fairy lights into a stained glass star lantern while two young people look on.",
+  "image": "images/cards/the-star.jpg",
+  "illustrated": true,
+  "video": "video/the-star.mp4"
  },
  {
   "id": "the-moon",
@@ -275,9 +289,10 @@
   "keywords_reversed": "Dimmed joy, delayed success",
   "value": "joy",
   "role": "Archetype",
-  "alt": "The Sun, major arcana 19. A dignified older Black figure in contemporary, chic clothing embodies joy, vitality, success, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-sun.png",
-  "illustrated": false
+  "alt": "The Sun, major arcana 19. A grandmother and children share oranges and laughter among sunflowers.",
+  "image": "images/cards/the-sun.jpg",
+  "illustrated": true,
+  "video": "video/the-sun.mp4"
  },
  {
   "id": "judgement",
@@ -289,9 +304,10 @@
   "keywords_reversed": "Self-doubt, ignoring the call",
   "value": "reckoning",
   "role": "Archetype",
-  "alt": "Judgement, major arcana 20. A dignified older Black figure in contemporary, chic clothing embodies reckoning, calling, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/judgement.png",
-  "illustrated": false
+  "alt": "Judgement, major arcana 20. At sunrise, a student rises from his desk, hand on his chest, as a discovery changes the course of his life.",
+  "image": "images/cards/judgement.jpg",
+  "illustrated": true,
+  "video": "video/judgement.mp4"
  },
  {
   "id": "the-world",
@@ -303,9 +319,10 @@
   "keywords_reversed": "Loose ends, near completion",
   "value": "completion",
   "role": "Archetype",
-  "alt": "The World, major arcana 21. A dignified older Black figure in contemporary, chic clothing embodies completion, belonging, set against a simple jewel-toned cosmic sky.",
-  "image": "images/cards/the-world.png",
-  "illustrated": false
+  "alt": "The World, major arcana 21. A community surrounds a new graduate, celebrating inside a ring of light.",
+  "image": "images/cards/the-world.jpg",
+  "illustrated": true,
+  "video": "video/the-world.mp4"
  },
  {
   "id": "ace-of-wands",

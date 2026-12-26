@@ -26,8 +26,8 @@
 <div class="mcard" id="mCard"><div class="face"><img id="mImg" alt=""><video id="mVid" muted playsinline preload="none" aria-hidden="true" hidden></video><div class="ph" id="mPh"></div></div><button id="mReplay" class="replay" hidden></button></div>
 <div class="mtext"><p class="pos" id="mPos"></p><h2 id="mTitle"></h2><p id="mMeta" class="meta"></p>
 <p id="mAlt" class="alt"></p>
-<div class="audio"><audio id="aud" controls preload="none"></audio>
-<div class="tts"><button id="ttsPlay">&#9654; Listen</button><button id="ttsStop">&#9632; Stop</button></div></div>
+<div class="audio"><audio id="aud" preload="none"></audio>
+<div class="player"><button id="ttsPlay" aria-label="Play narration"></button><canvas id="wave" tabindex="0" role="slider" aria-label="Narration position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas><span id="time">0:00</span></div></div>
 <details open><summary>Transcript</summary><p id="mTranscript"></p></details>
 <div class="nav"><button id="mNext" class="primary"></button></div></div></div></div>
 <div id="final" class="final" hidden><h2>Your reading is complete</h2><div class="row"><button id="again" class="primary">Reshuffle</button><button id="share">Share</button></div><p id="shareMsg" role="status"></p></div>

@@ -63,3 +63,7 @@ main{padding:20px;outline:none}.controls{display:flex;gap:10px;justify-content:c
 .final .x{top:12px;right:12px;width:44px;height:44px;border-radius:50%;padding:0}
 .final .x,.final .x:hover:not(:disabled),.final .x:focus-visible{border:0;background:none;outline:none;color:var(--cream);opacity:.6;font-size:1.5rem}
 .final .x:focus-visible{opacity:1;text-shadow:0 0 8px var(--cy)}
+
+/* keep the open card scaling when a foldable or rotated screen gets narrow again */
+.sheet{grid-template-columns:minmax(200px,300px) minmax(0,1fr)}.sheet>*{min-width:0}.mcard .face{width:100%}.mcard .face img{position:absolute;inset:0}
+@media(max-width:760px){.sheet{grid-template-columns:minmax(0,1fr)}}

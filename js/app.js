@@ -16,7 +16,7 @@ async function init(){
  $("#mClose").onclick=closeCard;$("#mNext").onclick=closeCard;wireWave();
  document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(S.open)closeCard();else $("#final").hidden=true});
  $("#fClose").onclick=()=>{$("#final").hidden=true;$("#btnRead").focus({preventScroll:true})};$("#again").onclick=()=>{$("#final").hidden=true;reset()};$("#share").onclick=share;
- window.onhashchange=route;route();
+ new ResizeObserver(place).observe($("#stage"));window.onhashchange=route;route();
 }
 function route(){const h=location.hash||"#/read",[path,q]=h.split("?");const arc=path==="#/arcana";
  $("#viewRead").hidden=arc;$("#viewArcana").hidden=!arc;$("#side").style.display=arc?"none":"";
@@ -39,6 +39,13 @@ function cut(){const r=rng(S.seed+7),n=Math.floor(20+r()*(S.deck.length-40));S.d
  const cs=[...$("#stage").querySelectorAll(".c")];cs.forEach((c,i)=>{c.style.transform=`translate(${i<7?-90:90}px,${(i%7)*-.6}px)`});
  setTimeout(()=>cs.forEach((c,i)=>c.style.transform=`translate(${i*.6}px,${-i*.6}px)`),900);
  setBtns(0,0,1,0);say("Deck cut.")}
+function place(){const st=$("#stage"),cs=[...st.querySelectorAll(".c")],W=st.clientWidth;if(!W||!cs.length)return;
+ if(S.phase==="fan"){const per=Math.ceil(S.deck.length/3);cs.forEach((b,i)=>b.style.left=(65+(i%per)*((W-130)/per))+"px")}
+ else if(S.phase==="laid"&&cs[0].querySelector(".lab")){const N=cs.length,small=W<700,per=small?Math.min(N,3):Math.min(N,5),rows=Math.ceil(N/per),rowH=small?186:200;
+  st.style.height=small?(rows===1?"240px":(rows*rowH+20)+"px"):N>5?"470px":"";
+  cs.forEach((b,k)=>{const row=Math.floor(k/per),col=k%per,cnt=Math.min(per,N-row*per),gap=small?W/per:Math.min(150,W/(cnt+.5)),lab=b.querySelector(".lab");
+   b.style.left=(W/2+(col-(cnt-1)/2)*gap)+"px";b.style.top=(small?(rows===1?110:90+row*rowH):N>5?130+row*200:220)+"px";
+   lab.style.width=small?(gap-8)+"px":"";lab.style.left=small?"50%":"";lab.style.marginLeft=small?-(gap-8)/2+"px":""})}}
 function fan(){const st=$("#stage");st.innerHTML="";st.style.height="";S.phase="fan";S.picks=[];const n=S.deck.length,W=st.clientWidth-130,rows=3,per=Math.ceil(n/rows);
  S.deck.forEach((card,i)=>{const b=cardEl(card,rev(S.seed,card.id)),row=Math.floor(i/per),k=i%per;b.dataset.i=i;
   b.style.left=(65+k*(W/per))+"px";b.style.top=(90+row*122)+"px";b.style.transform="scale(.8)";const u=per>1?k/(per-1)*2-1:0;b.style.rotate=(u*14)+"deg";b.style.translate="0 "+(u*u*26)+"px";b.setAttribute("aria-label",`Face-down card ${i+1} of ${n}`);b.onclick=()=>choose(b,i);st.append(b)});
@@ -46,10 +53,8 @@ function fan(){const st=$("#stage");st.innerHTML="";st.style.height="";S.phase="
 function choose(b,i){if(S.phase!=="fan"||b.classList.contains("picked"))return;const card=S.deck[i];S.picks.push({card,r:rev(S.seed,card.id)});b.classList.add("picked");
  b.style.transform="scale(.8) translateY(-24px)";say(`${S.picks.length} of ${S.spread.count} chosen.`);if(S.picks.length===S.spread.count)layout()}
 function layout(){S.phase="laid";setBtns(0,0,0,0);const st=$("#stage"),N=S.picks.length;
- setTimeout(()=>{st.innerHTML="";const W=st.clientWidth,small=W<700,per=small?Math.min(N,3):Math.min(N,5),rows=Math.ceil(N/per),rowH=small?186:200;
-  st.style.height=small?(rows===1?"240px":(rows*rowH+20)+"px"):N>5?"470px":"";S.picks.forEach((p,k)=>{const b=cardEl(p.card,p.r),row=Math.floor(k/per),col=k%per,cnt=Math.min(per,N-row*per);
-  const gap=small?W/per:Math.min(150,W/(cnt+.5));b.style.left=(W/2+(col-(cnt-1)/2)*gap)+"px";b.style.top=(small?(rows===1?110:90+row*rowH):N>5?130+row*200:220)+"px";b.setAttribute("aria-label",`Card ${k+1}: ${S.spread.positions[k].name}, face down`);
-  const lab=el("span","lab",S.spread.positions[k].name);if(small){lab.style.width=(gap-8)+"px";lab.style.left="50%";lab.style.marginLeft=-(gap-8)/2+"px"}b.append(lab);b.onclick=()=>{S.idx=k;openCard()};st.append(b);setTimeout(()=>{b.classList.add("flip");b.setAttribute("aria-label",`${S.spread.positions[k].name}: ${p.card.name}${p.r?", reversed":""}. Open reading.`)},500+k*350)});
+ setTimeout(()=>{st.innerHTML="";S.picks.forEach((p,k)=>{const b=cardEl(p.card,p.r);b.setAttribute("aria-label",`Card ${k+1}: ${S.spread.positions[k].name}, face down`);
+  b.append(el("span","lab",S.spread.positions[k].name));b.onclick=()=>{S.idx=k;openCard()};st.append(b);setTimeout(()=>{b.classList.add("flip");b.setAttribute("aria-label",`${S.spread.positions[k].name}: ${p.card.name}${p.r?", reversed":""}. Open reading.`)},500+k*350)});place();
   setTimeout(()=>{setBtns(1,0,0,1);say("Your cards are revealed. Begin the reading to hear each one in order.")},700+N*350)},600)}
 const file=k=>"audio/"+k.replace(/\//g,"-")+".mp3";
 function keys(p,pos){const id=p.card.id;return pos?[`card/${id}`,`pos/${S.spread.id}/${S.idx+1}`,`${p.r?"rev":"up"}/${id}`]:[`card/${id}`,`about/${id}`]}

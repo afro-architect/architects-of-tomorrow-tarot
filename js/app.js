@@ -61,15 +61,21 @@ function openCard(p,pos,mode){mode=mode||"read";S.mode=mode;let item;
  const a=$("#aud");a.pause();a.removeAttribute("src");a.hidden=true
  const mc=$("#mCard");mc.classList.toggle("rv",!!item.r);const i=$("#mImg");i.src=c.image;i.hidden=false;i.onerror=()=>i.hidden=true;$("#mPh").textContent=c.name;
  $("#mNext").textContent=mode==="read"?(S.idx<S.picks.length-1?"Next card →":"Finish reading"):"Close";
+ motion(c);
  mc.classList.remove("anim");void mc.offsetWidth;mc.classList.add("anim");
  $("#modal").hidden=false;$("#mClose").focus();
  const go=()=>{if(mode==="read")speak()};mc.querySelector(".face").addEventListener("animationend",go,{once:true});
  if(matchMedia("(prefers-reduced-motion:reduce)").matches)go()}
+function motion(c){const v=$("#mVid"),btn=$("#mReplay");v.pause();v.hidden=true;btn.hidden=true;if(!c.video){v.removeAttribute("src");return}
+ v.poster=c.image;v.src=c.video;btn.textContent="\u25B6 Play animation";btn.hidden=false;
+ const start=()=>{v.hidden=false;v.currentTime=0;v.play().then(()=>{btn.hidden=true}).catch(()=>{v.hidden=true;btn.hidden=false})};
+ btn.onclick=start;v.onended=()=>{btn.textContent="\u21BB Watch again";btn.hidden=false};v.onerror=()=>{v.hidden=true;btn.hidden=true};
+ if(!matchMedia("(prefers-reduced-motion:reduce)").matches)start()}
 function fallback(){const a=$("#aud");a.hidden=true;a.removeAttribute("src");const u=new SpeechSynthesisUtterance(S.script);u.rate=.95;speechSynthesis.speak(u)}
 function speak(){speechSynthesis.cancel();if(!S.keys)return;const a=$("#aud");a.pause();let i=0;const keys=S.keys,tok=S.tok=(S.tok||0)+1;
  const play=()=>{if(tok!==S.tok||i>=keys.length)return;a.src=file(keys[i]);a.play().catch(()=>{})};
  a.hidden=false;a.onended=()=>{i++;play()};a.onerror=()=>{if(tok===S.tok)fallback()};play()}
-function closeCard(){if(!S.open)return;S.tok++;speechSynthesis.cancel();$("#aud").pause();S.open=false;$("#modal").hidden=true;
+function closeCard(){if(!S.open)return;S.tok++;speechSynthesis.cancel();$("#aud").pause();$("#mVid").pause();S.open=false;$("#modal").hidden=true;
  if(S.mode==="read"){if(S.idx<S.picks.length-1){S.idx++;setTimeout(openCard,600)}else{setTimeout(()=>{$("#final").hidden=false;$("#again").focus()},400)}}
  else if(S.lastFocus)S.lastFocus.focus()}
 function renderGrid(){const g=$("#grid");g.innerHTML="";document.querySelectorAll(".filters button").forEach(b=>b.classList.toggle("sel",b.textContent===S.filter));

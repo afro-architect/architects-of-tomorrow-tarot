@@ -56,7 +56,8 @@
   "role": "Archetype",
   "alt": "The Empress, card III. A chic older Black woman with silver locs sits on a living timber throne wrapped in moss and ferns, one hand on a basket of herbs and fruit. She looks straight out of the card at you with a warm, knowing smile, a shared moment of abundance and trust.",
   "image": "images/cards/the-empress.jpg",
-  "illustrated": true
+  "illustrated": true,
+  "video": "video/the-empress.mp4"
  },
  {
   "id": "the-emperor",
@@ -70,7 +71,8 @@
   "role": "Archetype",
   "alt": "The Emperor, card IV. A stylish elder Black man with silver-grey microtwists and a neat beard sits upright in an onyx and black mudcloth jacket, looking out at you with a steady, warm gaze. He holds the hand of a seated woman whose hand and wrist alone enter the frame, showing protection and supportive presence.",
   "image": "images/cards/the-emperor.jpg",
-  "illustrated": true
+  "illustrated": true,
+  "video": "video/the-emperor.mp4"
  },
  {
   "id": "the-hierophant",
@@ -202,7 +204,7 @@
   "keywords_reversed": "Clinging, fear of change",
   "value": "endings",
   "role": "Archetype",
-  "alt": "Death, major arcana 13. People share seeds beside a young plant and packed boxes, marking an ending and a new start.",
+  "alt": "Death, major arcana 13. People share keys beside a young plant and packed boxes, marking an ending and a new start.",
   "image": "images/cards/death.jpg",
   "illustrated": true,
   "video": "video/death.mp4"
@@ -411,7 +413,7 @@
   "value": "Creative Conflict",
   "role": "Scene",
   "domain": "passion, work and creative drive",
-  "alt": "Five of Wands (Creative Conflict). Five adults spar playfully with wooden staffs on a rocky coast.",
+  "alt": "Five of Wands (Creative Conflict). Five adults gather and cut driftwood on a rocky coast, each working their own way.",
   "image": "images/cards/five-of-wands.jpg",
   "illustrated": true,
   "concept": "Creative Conflict",
@@ -519,7 +521,7 @@
   "value": "curiosity",
   "role": "Maiden",
   "domain": "passion, work and creative drive",
-  "alt": "Page of Wands. A young Black woman around 26 stands calf-deep in a coastal stream, a long pointed wand aimed at a large fish and a heavy net holding two smaller fish and kelp. Her face is lifted with focus and excitement as youth and elders watch, like a young instructor teaching her community.",
+  "alt": "Page of Wands (curiosity). A young woman teaches in a coastal stream as a fish leaps away, a net of fish in her hand and her community watching.",
   "image": "images/cards/page-of-wands.jpg",
   "illustrated": true,
   "video": "video/page-of-wands.mp4"
@@ -871,7 +873,7 @@
   "value": "Healing & Repair",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Three of Swords (Healing & Repair). A silver-haired engineer and three young apprentices repair a curving solar installation with slender silver tools.",
+  "alt": "Three of Swords (Healing & Repair). A silver-haired engineer and three young apprentices mend a cracked solar panel, one new piece at a time.",
   "image": "images/cards/three-of-swords.jpg",
   "illustrated": true,
   "concept": "Healing & Repair",
@@ -889,7 +891,7 @@
   "value": "Rest & Restoration",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Four of Swords (Rest & Restoration). An elder healer watches over a resting young person in a deep blue room with swords mounted on the wall.",
+  "alt": "Four of Swords (Rest & Restoration). An elder keeps watch with a warm cup while a young person naps peacefully, four swords resting on the wall.",
   "image": "images/cards/four-of-swords.jpg",
   "illustrated": true,
   "concept": "Rest & Restoration",
@@ -925,7 +927,7 @@
   "value": "Transition & Guidance",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Six of Swords (Transition & Guidance). A silver-curled elder in a boat on calm blue water shows three children a glowing star chart, swords standing upright along both sides.",
+  "alt": "Six of Swords (Transition & Guidance). A silver-curled elder in a boat on calm blue water shows three children a glowing star chart, six sheathed swords stowed safely at the front.",
   "image": "images/cards/six-of-swords.jpg",
   "illustrated": true,
   "concept": "Transition & Guidance",
@@ -997,7 +999,7 @@
   "value": "Endings & Renewal",
   "role": "Scene",
   "domain": "mind, truth and communication",
-  "alt": "Ten of Swords (Endings & Renewal). At sunrise neighbors of several generations rebuild a wind turbine, with swords set down in the earth below.",
+  "alt": "Ten of Swords (Endings & Renewal). At sunrise neighbors gather around a model wind turbine, the finished one on the hill and ten swords laid to rest.",
   "image": "images/cards/ten-of-swords.jpg",
   "illustrated": true,
   "concept": "Endings & Renewal",
@@ -1015,7 +1017,7 @@
   "value": "The Emerging Innovator",
   "role": "Maiden",
   "domain": "mind, truth and communication",
-  "alt": "Page of Swords. A young apprentice holds a glowing blueprint and a slim sword while a smiling elder looks on.",
+  "alt": "Page of Swords (The Emerging Innovator). A young apprentice draws on a glowing blueprint with a silver stylus while a smiling elder looks on.",
   "image": "images/cards/page-of-swords.jpg",
   "illustrated": true,
   "role_title": "The Emerging Innovator",

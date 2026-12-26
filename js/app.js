@@ -7,7 +7,7 @@ function shuffled(seed){const r=rng(seed),d=[...S.cards].sort((a,b)=>S.cards.ind
 const rev=(seed,id)=>{if(!$("#rev").checked)return false;let h=seed;for(const ch of id)h=Math.imul(h^ch.charCodeAt(0),16777619);return rng(h)()<.3};
 const say=m=>$("#status").textContent=m;
 async function init(){
- [S.cards,S.spreads]=await Promise.all([fetch("data/cards.json").then(r=>r.json()),fetch("data/spreads.json").then(r=>r.json()),fetch("data/narration.json").then(r=>r.json()).then(n=>Object.assign(N,n))]);
+ [S.cards,S.spreads]=await Promise.all([fetch("data/cards.json",{cache:"no-cache"}).then(r=>r.json()),fetch("data/spreads.json",{cache:"no-cache"}).then(r=>r.json()),fetch("data/narration.json",{cache:"no-cache"}).then(r=>r.json()).then(n=>Object.assign(N,n))]);
  const ul=$("#spreadList");S.spreads.forEach(sp=>{const li=el("li"),b=el("button",null,`${sp.name} <small>(${sp.count})</small>`);b.onclick=()=>pick(sp.id);li.append(b);ul.append(li)});
  const f=$(".filters");["All","Major","Wands","Cups","Swords","Pentacles"].forEach(n=>{const b=el("button",null,n);b.onclick=()=>{S.filter=n;renderGrid()};f.append(b)});
  $("#revHelp").onclick=e=>{const t=$("#revText");t.hidden=!t.hidden;e.target.setAttribute("aria-expanded",!t.hidden)};
@@ -39,9 +39,9 @@ function cut(){const r=rng(S.seed+7),n=Math.floor(20+r()*(S.deck.length-40));S.d
  const cs=[...$("#stage").querySelectorAll(".c")];cs.forEach((c,i)=>{c.style.transform=`translate(${i<7?-90:90}px,${(i%7)*-.6}px)`});
  setTimeout(()=>cs.forEach((c,i)=>c.style.transform=`translate(${i*.6}px,${-i*.6}px)`),900);
  setBtns(0,0,1,0);say("Deck cut.")}
-function fan(){const st=$("#stage");st.innerHTML="";S.phase="fan";S.picks=[];const n=S.deck.length,W=st.clientWidth-130,rows=2,per=Math.ceil(n/rows);
+function fan(){const st=$("#stage");st.innerHTML="";S.phase="fan";S.picks=[];const n=S.deck.length,W=st.clientWidth-130,rows=3,per=Math.ceil(n/rows);
  S.deck.forEach((card,i)=>{const b=cardEl(card,rev(S.seed,card.id)),row=Math.floor(i/per),k=i%per;b.dataset.i=i;
-  b.style.left=(65+k*(W/per))+"px";b.style.top=(120+row*150)+"px";b.style.transform="scale(.8)";b.setAttribute("aria-label",`Face-down card ${i+1} of ${n}`);b.onclick=()=>choose(b,i);st.append(b)});
+  b.style.left=(65+k*(W/per))+"px";b.style.top=(90+row*122)+"px";b.style.transform="scale(.8)";const u=per>1?k/(per-1)*2-1:0;b.style.rotate=(u*14)+"deg";b.style.translate="0 "+(u*u*26)+"px";b.setAttribute("aria-label",`Face-down card ${i+1} of ${n}`);b.onclick=()=>choose(b,i);st.append(b)});
  setBtns(0,0,0,0);say(`Choose ${S.spread.count} card${S.spread.count>1?"s":""} by instinct. 0 of ${S.spread.count} chosen.`)}
 function choose(b,i){if(S.phase!=="fan"||b.classList.contains("picked"))return;const card=S.deck[i];S.picks.push({card,r:rev(S.seed,card.id)});b.classList.add("picked");
  b.style.transform="scale(.8) translateY(-24px)";say(`${S.picks.length} of ${S.spread.count} chosen.`);if(S.picks.length===S.spread.count)layout()}

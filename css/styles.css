@@ -38,3 +38,5 @@ audio{width:100%}.tts{margin:6px 0;display:flex;gap:8px}details{margin:10px 0}su
 .final{position:fixed;inset:0;background:#05061ce6;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}.row{display:flex;gap:10px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.sheet{grid-template-columns:1fr}.c{width:80px;height:132px;margin:-66px 0 0 -40px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gc img,.c .f img,.mcard img{position:relative;z-index:1}
+#side[style*="none"]+main{grid-column:1/-1}
